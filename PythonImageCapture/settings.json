@@ -1,0 +1,17 @@
+{
+  "connection_mode": "WiFi",
+  "wifi_host": "192.168.137.189",
+  "wifi_port": 5000,
+  "serial_port": "COM9",
+  "baud_rate": 115200,
+  "save_folder": "",
+  "plantnet_api_key": "2b10o5zpBBZtKcTM7kNmso1u",
+  "plantnet_project": "diseases",
+  "plantnet_organs": "leaf",
+  "controller_host": "192.168.137.85",
+  "controller_port": 6000,
+  "moisture_threshold_percent": 50,
+  "heater_on_below_c": 20.0,
+  "cooler_on_above_c": 24.0,
+  "automation_enabled": true
+}
